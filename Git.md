@@ -41,4 +41,4 @@ chore | 빌드 태스크 업데이트, 패키지 매니저 설정 (실제 produc
   * `git pull upstream main`
   * `git push origin main`
 ![image](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/assets/66409882/f0c9e635-eb8e-4c44-9987-c1bf0293b066)
-`git push origin main` 대신 `Sync fock` 버튼을 눌러서 `Update branch`도 가능하다.
+5단계에 명시된 `git push origin main` 대신 `Sync fock` 버튼을 눌러서 `Update branch`도 가능하다.
