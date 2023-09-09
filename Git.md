@@ -21,6 +21,8 @@ chore | 빌드 태스크 업데이트, 패키지 매니저 설정 (실제 produc
 
 ## Git 모델
 
+### Github flow
+
 ![image](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/assets/66409882/3c8070d5-b2d7-48bc-ab5d-7999af1d974c)
 
 ### Github
