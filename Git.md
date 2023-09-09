@@ -38,6 +38,7 @@ chore | 빌드 태스크 업데이트, 패키지 매니저 설정 (실제 produc
   * 작업 브랜치명: feature/11-login-button
   * PR시 : main ← feature/login-button
 5. PR merge가 된 이 후 다음과 같은 동작을 실행하여 최신화한다.
-  * git pull upstream main
-  * git push origin main
-
+  * `git pull upstream main`
+  * `git push origin main`
+![image](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/assets/66409882/f0c9e635-eb8e-4c44-9987-c1bf0293b066)
+`git push origin main` 대신 `Sync fock` 버튼을 눌러서 `Update branch`도 가능하다.
