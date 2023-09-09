@@ -30,7 +30,7 @@ chore | 빌드 태스크 업데이트, 패키지 매니저 설정 (실제 produc
 1. 원본(upstream) 레포 Fork → 개인 레포(origin)
 2. 로컬에서 git clone 후 main 브랜치를 기준 작업 브랜치를 만들어 진행
   * 작업 브랜치 이름 규칙
-    * [prefix/이슈_번호-작업_사항(camelCase로 명명)]
+    * [prefix/이슈_번호-작업_사항(kebab-case로 명명)]
 3. 작업 완료시 개인 레포(origin)으로 push
   * git push origin 작업 브랜치
     * ex) git push origin featre/10-initial-setting
