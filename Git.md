@@ -37,7 +37,7 @@ chore | 빌드 태스크 업데이트, 패키지 매니저 설정 (실제 produc
 4. 개인 레포(origin)에서 원본 레포(upstream)로 PR 제출
   * 작업 브랜치명: feature/11-login-button
   * PR시 : main ← feature/login-button
-5. PR merge가 된 이 후 다음과 같은 동작을 실행하여 최신화한다.
+5. PR merge가 된 이 후 local에서 다음과 같은 동작을 실행하여 최신화한다.
   * `git pull upstream main`
   * `git push origin main`
 ![image](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/assets/66409882/f0c9e635-eb8e-4c44-9987-c1bf0293b066)
