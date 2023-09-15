@@ -8,3 +8,10 @@
 * 고정된 값은 `px`을 사용하지만 아닌 경우 숫자를 사용한다.
 * `useState<boolean>`은 `chakra`에서 제공하는 hook인 `useBoolean`을 사용하도록 한다.
 * component(chakra)에 prop을 줄 때 `{}`를 사용하는 경우는 `number`와 `state` 형식만 가능하게 하고 나머지는(`string`) `""`로 한다
+
+## 색상
+
+* 기본 주요 색상은 'green.400'으로 한다.
+* hover(active) 같은 동작시 'green.500'으로 한다.
+* color가 적용이 안될시 `colorSchme="green"`으로 한다.
+* delete와 같은 부정적인 동작을 하는 버튼의 색상은 'blackAlpha.400'으로 한다.
