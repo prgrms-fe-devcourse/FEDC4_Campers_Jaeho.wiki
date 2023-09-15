@@ -4,3 +4,4 @@
   * [기능](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/wiki/Feature#%EF%B8%8F-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
   * [구조](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/wiki/Stureture)
   * [Git(Github)](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/wiki/Git)
+  * [규칙](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/wiki/Rules)
