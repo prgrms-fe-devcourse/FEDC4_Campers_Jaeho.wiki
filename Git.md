@@ -42,3 +42,15 @@ chore | 빌드 태스크 업데이트, 패키지 매니저 설정 (실제 produc
   * `git push origin main`
 ![image](https://github.com/prgrms-fe-devcourse/FEDC4_Campers_Jaeho/assets/66409882/f0c9e635-eb8e-4c44-9987-c1bf0293b066)
 5단계에 명시된 `git push origin main` 대신 `Sync fock` 버튼을 눌러서 `Update branch`도 가능하다.
+
+## Issue, PR
+
+### Issue
+
+* Issue 제목 작성시 `refactor`, `bug`, `feat`가 존재하는데 이슈의 주요한 것을 선택해 작성한다.
+* 체크박스에 할 일 목록들이 있는데 최대한 세부적으로 작성하도록 한다.
+
+### PR
+
+* Issue의 제목과 PR의 제목을 일치 혹은 동일한 의미를 가지게 작성한다.
+* Issue에 있던 할 일 목록들과 매칭이 되게 작성한다.(꼭 일치하는 것이 아닌 흐름을 일치하게 한다)
